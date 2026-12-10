@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Путь способностей — прототип</title>
+  <meta name="description" content="Прототип раздела «Путь способностей»: диагностика, паспорт и кабинет вуза в визуальном стиле платформы «Содружество».">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="proto-bar">Прототип для стратегической сессии. Это не официальный сервис, ответы остаются в этом браузере.</div>
+  <header class="header">
+    <div class="container header-row">
+      <a class="logo" href="#home" data-view="home">
+        <span class="logo-plate"><span>Содружество</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home" data-view="home">Главная</a>
+        <a href="#quiz" data-view="quiz">Диагностика</a>
+        <a href="#passport" data-view="passport">Паспорт</a>
+        <a href="#path" data-view="path">Траектория</a>
+        <a href="#partner" data-view="partner">Вуз и банк</a>
+        <button class="nav-login" type="button" data-action="login">Войти</button>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost btn-sm" type="button" data-action="login">Войти</button>
+        <button class="btn btn-sm" type="button" data-action="start">Пройти тест</button>
+        <button class="menu-btn" type="button" data-action="menu" aria-expanded="false" aria-controls="nav">
+          <span class="menu-lines" aria-hidden="true"></span>
+          <span class="visually-hidden">Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="app" class="container"></main>
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>Прототип концепции «Путь способностей». Не собирает данные и не заменяет платформу.</p>
+      <button type="button" class="text-btn" data-action="notes">Заметки для команды</button>
+    </div>
+  </footer>
+  <div id="modal"></div>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
