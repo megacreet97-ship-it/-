@@ -488,6 +488,18 @@
   }
 
   document.body.addEventListener("click", function (event) {
+    const link = event.target.closest("a[href]");
+    if (link) {
+      const raw = link.getAttribute("href") || "";
+      const view = raw.charAt(0) === "#" ? raw.slice(1) : (link.getAttribute("data-view") || "");
+      if (view) {
+        event.preventDefault();
+        state.menu = false;
+        if (location.hash === "#" + view) route();
+        else location.hash = view;
+        return;
+      }
+    }
     if (event.target.classList && event.target.classList.contains("modal-back")) {
       state.modal = null;
       render();
